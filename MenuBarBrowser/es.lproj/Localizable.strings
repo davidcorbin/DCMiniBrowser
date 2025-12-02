@@ -1,0 +1,32 @@
+/* Settings View */
+"Web Page URL" = "Dirección Web";
+"URL:" = "URL:";
+"https://example.com/..." = "https://ejemplo.com/...";
+"Enter the URL of any web page you want to display" = "Introduce la URL de la página web que quieras mostrar";
+"Behavior" = "Comportamiento";
+"Launch at login" = "Abrir al iniciar sesión";
+"Automatically start DCMiniBrowser when you log in" = "Iniciar DCMiniBrowser automáticamente al iniciar sesión";
+"Refresh page when opening popover" = "Recargar página al abrir";
+"Automatically reload the web page each time you click the menu bar icon" = "Recargar la página web automáticamente cada vez que hagas clic en el icono de la barra de menús";
+"Hide navigation bar" = "Ocultar barra de navegación";
+"Hide the browser navigation bar to maximize the web view area" = "Ocultar la barra de navegación del navegador para maximizar el área de visualización web";
+"Popover Size" = "Tamaño de la ventana";
+"Width:" = "Ancho:";
+"Height:" = "Alto:";
+"px" = "px";
+"Changes will take effect the next time you open the popover" = "Los cambios surtirán efecto la próxima vez que abras la ventana";
+"Quit DCMiniBrowser" = "Salir de DCMiniBrowser";
+
+/* Menu Bar Controller */
+"Open Browser" = "Abrir Navegador";
+"Settings..." = "Ajustes...";
+"Quit" = "Salir";
+
+/* Web View Controller */
+"Back" = "Atrás";
+"Forward" = "Adelante";
+"Enter URL..." = "Introduce URL...";
+"Refresh" = "Recargar";
+"Open in Browser" = "Abrir en Navegador";
+"Settings" = "Ajustes";
+"Close Settings" = "Cerrar Ajustes";
